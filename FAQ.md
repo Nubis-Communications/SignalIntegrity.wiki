@@ -9,3 +9,7 @@ Install Get Pip: https://pip.pypa.io/en/latest/installing/
 Install Numpy from http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy  
 PIP install matplotlib  
 
+# How to set up the project with git
+create a directory somewhere on your machine called PySI
+from within that directory type: git init
+This adds an empty repository.  Then type: git remote add origin 
