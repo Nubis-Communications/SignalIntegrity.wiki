@@ -10,6 +10,15 @@ Install Numpy from http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 PIP install matplotlib  
 
 # How to set up the project with git
+These instructions assume you've installed git on your machine and installed pip.
+
 create a directory somewhere on your machine called PySI
-from within that directory type: git init
-This adds an empty repository.  Then type: git remote add origin 
+from within that directory type:
+    git init
+This adds an empty repository.  Then type:
+    git remote add origin https://github.com/TeledyneLeCroy/PySI.git
+This identifies where the git remote repository is on the internet.  Then type:
+    git pull origin changes
+this gets all of the files on the branch changes - this is where most of the work is done.  You could pull master if you wanted the latest sanctioned changes.  Then type
+    pip install -e .
+This will install PySI on your machine, but the code executed will always be the code in your PySI directory.  This way, you can keep pulling changes from origin and it will affect your PySI installation.
