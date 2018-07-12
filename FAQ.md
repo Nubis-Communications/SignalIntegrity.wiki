@@ -25,11 +25,11 @@ This will install PySI on your machine, but the code executed will always be the
 
 if you look in the PySI directory, you will find the directory .git (hidden on linux machines).  You will want to edit the file under .git\info\exclude with a text editor and add the following lines to the end:
 
-*.pyc
-*.aux
-*.log
-*.project
-*.pydevproject
-PySIApp/Help/PySIHelp.html.LyXconv/
+*.pyc  
+*.aux  
+*.log  
+*.project  
+*.pydevproject  
+PySIApp/Help/PySIHelp.html.LyXconv/  
 
 This will make sure that certain files are excluded from being checked in to git
