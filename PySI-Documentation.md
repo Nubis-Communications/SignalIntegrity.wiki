@@ -1,1 +1,1 @@
-[documentation](https://github.com/TeledyneLeCroy/PySI/blob/master/PySIApp/Help/PySIHelp.html.LyXconv/PySIHelp.html)
+[Software Documentation](http://teledynelecroy.github.io/PySI/Doc/xhtml/index.xhtml)
