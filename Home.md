@@ -9,5 +9,5 @@ PySI is Python based software for signal and power integrity.  It has two main u
     * Deembedding.
     * Virtual Probing.
     * Viewing s-parameter files.
-* SignalIntegrity - a library of Python packages that allow you to create scripted solutions to various signal integrity problems.
+* [SignalIntegrity](http://teledynelecroy.github.io/PySI/Doc/xhtml/index.xhtml) - a library of Python packages that allow you to create scripted solutions to various signal integrity problems.
 
