@@ -10,7 +10,7 @@ Install Numpy from http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 PIP install matplotlib  
 
 # How to set up the project with git
-These instructions assume you've installed git on your machine and installed pip.
+These instructions assume you've installed [Git](https://git-scm.com/) on you machine and have installed  [pip](https://packaging.python.org/tutorials/installing-packages/).
 
 create a directory somewhere on your machine called PySI  
 from within that directory type:  
