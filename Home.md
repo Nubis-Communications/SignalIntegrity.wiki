@@ -1,1 +1,13 @@
-Welcome to the PySI wiki!
+![](http://teledynelecroy.github.io/PySI/tlecroy-logo.jpg)
+# Welcome to the PySI wiki!
+
+PySI is Python based software for signal and power integrity.  It has two main uses:
+
+* PySIApp - A GUI software application that is a front-end for the SignalIntegrity library.  It can be used for:
+    * Linear circuit and system simulation.
+    * Solving for interconnected circuits and s-parameter blocks.
+    * Deembedding.
+    * Virtual Probing.
+    * Viewing s-parameter files.
+* SignalIntegrity - a library of Python packages that allow you to create scripted solutions to various signal integrity problems.
+
