@@ -3,7 +3,7 @@
 
 PySI is Python based software for signal and power integrity.  It has two main uses:
 
-* PySIApp - A GUI software application that is a front-end for the SignalIntegrity library.  It can be used for:
+* [PySIApp](http://teledynelecroy.github.io/PySI/PySIApp/Help/PySIHelp.html.LyXconv/PySIHelp.html) - A GUI software application that is a front-end for the SignalIntegrity library.  It can be used for:
     * Linear circuit and system simulation.
     * Solving for interconnected circuits and s-parameter blocks.
     * Deembedding.
