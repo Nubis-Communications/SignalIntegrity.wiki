@@ -42,7 +42,16 @@ then all of the objects are listed as si.xxx where xxx are the initials in [__in
 A software developer using scripts based on the SignalIntegrity package uses the [package documentation](http://teledynelecroy.github.io/PySI/Doc/xhtml/index.xhtml).  This documentation was generated using a tool called [Doxygen](http://www.doxygen.nl/).
 Unfortunately, Doxygen is a tool made for C++ and Java and is not perfect for Python.  I chose it originally because it is capable of creating [LaTeX](https://www.latex-project.org/) documentation that was originally intended with my book - that idea was abandoned.  But still, it produces a very good documentation system.  Again, I've only been successful setting this up on a Linux machine.  When properly set up, it is invoked from the [Doc](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc) directory using:
 
-    doxygen SignalIntegrity
+    doxygen SignalIntegrityWindows
 
-This uses the configuration provided in the [SignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrity) configuration file and blows out two directories underneath - one called latex with the LaTeX documentation and another called xhtml with the web documentation.
+
+or:
+
+
+    doxygen SignalIntegrityLinux
+
+
+depending on which platform you're on.
+
+This uses the configuration provided in the [SignalIntegrityWindows](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityWindows) or [SignalIntegrityLinux](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityLinux) configuration file and blows out two directories underneath - one called latex with the LaTeX documentation and another called xhtml with the web documentation.
 
