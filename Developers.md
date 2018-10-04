@@ -3,7 +3,7 @@ This page contains the instructions for developers that want to modify and contr
 The topics covered here are:
 * [Code develpment and releases](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#code-development-and-releases)
 * [Coding Standards](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#coding-standards)
-* PySIApp help system development
+* [PySIApp help system development](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/_edit#pysiapp-help-system-development)
 * Code documentation
 * Code testing
 ***
@@ -26,3 +26,6 @@ All of this detail really only pertains to the accompanying book, but while code
 * number of lines (cannot exceed a hard-coded constant number currently set to 67)
 * line length (cannot exceed a hard-coded constant number currently set to 88 characters)
 Any listing generated that exceeds these numbers and fails the test simply cannot be included in the book until fixed.  Fixing can be made by reduction of line lengths, usually by breaking lines, and reduction of code length either through the use of pragmas, or by breaking up the method.  Class listings are made often with multiple methods listed, and sometimes these class listings can be broken into multiple listings showing the multiple methods.
+***
+## PySIApp Help System Development
+The help system for PySIApp is written in LyX in the file ~/PySIApp/Help/PySIHelp.lyx.  The file is converted into a sort of website under the directory ~/PySIApp/Help/PySIHelp.html.LyXconv using a program called elyxer.
