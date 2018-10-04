@@ -3,7 +3,7 @@ This page contains the instructions for developers that want to modify and contr
 The topics covered here are:
 * [Code develpment and releases](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#code-development-and-releases)
 * [Coding Standards](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#coding-standards)
-* [PySIApp help system development](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/_edit#pysiapp-help-system-development)
+* [PySIApp help system development](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#pysiapp-help-system-development)
 * Code documentation
 * Code testing
 ***
