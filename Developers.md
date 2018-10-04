@@ -53,5 +53,5 @@ or:
 
 depending on which platform you're on.
 
-This uses the configuration provided in the [SignalIntegrityWindows](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityWindows) or [SignalIntegrityLinux](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityLinux) configuration file and blows out two directories underneath - one called latex with the LaTeX documentation and another called xhtml with the web documentation.
+This uses the configuration provided in the [SignalIntegrityWindows](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityWindows) or [SignalIntegrityLinux](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityLinux) configuration file and creates a directory called xhtml with the web documentation.
 
