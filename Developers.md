@@ -1,0 +1,27 @@
+This page contains the instructions for developers that want to modify and contribute to the PySI project.
+***
+The topics covered here are:
+* Code development
+* PySIApp help system development
+* Code documentation
+* Code testing
+***
+## Code Development and Releases
+Currently there are two main branches of the git repository used.
+* changes - where all derived branches for code development should be made from.
+* master - where the _released_ code is.
+
+For the time being, only the originator of PySI retains the ability to check in on the master branch.  Anyone can check in on any other branches.  Periodically, during development, developers should merge the branch changes onto their branch to keep up to date with any currently approved changes - meaning they are not released, but they are intended to be released at some point in time.  When any development branches are complete enough, the changes branch should be merged onto the development branch, any problems resolved, and then the development branch should be merged onto changes.  A release occurs by merging the changes branch onto the master branch.
+***
+## Coding Standards
+PySI doesn't really adhere strictly to any particular coding standards.  There are, however, a few things to make sure of.  One is that unit tests are generated for any new code and that code coverage is checked.  Because this code is developed in conjunction with a text book, there are listings that appear in the book and this causes the need for certain special things done during the existing unit tests.  You will find that some tests write listings that are included in the book.  The code that writes these listings strip off the comments (as these can be read in the accompanying code documentation), and removes certain esoteric code that is deemed to not be of interest in the textbook.  In other words, the textbook is concentrating on the algorithms themselves and as such don't need to list certain exception checking and handling, results caching and other things that would detract from the understanding of the algorithm.
+The control over the listings is performed through the use of comment lines containing the word _pragma_ .  Comment lines containing this will look for other tokens that control how the pragma is executed during code listing generation:
+* exclude - tells the generator to begin excluding lines.
+* include - tells the generator to begin including lines again.
+* silent - tells the generator to be silent when excluding lines.  Silent exclusion means the lines simply disappear from the listing.  Otherwise, excluded lines are replaced with an ellipses (...) to indicate that something is not being shown.
+* outdent - sometimes code is excluded that would normally cause the subsequent code to be indented, and removing the code would cause the indentation to be incorrect.  For example, the removal of an if statement.  outdent tells the generator to outdent the subsequent code.
+* indent - after a section that is usually indented, but has been outdented in the listing, indent tells the generator to begin indenting again.
+All of this detail really only pertains to the accompanying book, but while code is being modified, it is good to keep these areas properly up to date.  Since the code listings are written in unit tests, the regression tests will fail whenever code that generates a listing is modified, but prior to relearning the test, the proper listing format should be checked.  Also, code listings that appear in the book must meet certain criteria that is also tested by the unit tests, these are:
+* number of lines (cannot exceed a hard-coded constant number currently set to 67)
+* line length (cannot exceed a hard-coded constant number currently set to 88 characters)
+Any listing generated that exceeds these numbers and fails the test simply cannot be included in the book until fixed.  Fixing can be made by reduction of line lengths, usually by breaking lines, and reduction of code length either through the use of pragmas, or by breaking up the method.  Class listings are made often with multiple methods listed, and sometimes these class listings can be broken into multiple listings showing the multiple methods.
