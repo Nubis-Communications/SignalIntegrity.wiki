@@ -4,7 +4,7 @@ The topics covered here are:
 * [Code develpment and releases](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#code-development-and-releases)
 * [Coding Standards](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#coding-standards)
 * [PySIApp help system development](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#pysiapp-help-system-development)
-* Code documentation
+* [Package documentation](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#package-documentation)
 * Code testing
 ***
 ## Code Development and Releases
@@ -31,4 +31,5 @@ Any listing generated that exceeds these numbers and fails the test simply canno
 The help system for PySIApp is written in LyX in the file [PySIHelp.lyx](https://github.com/TeledyneLeCroy/PySI/tree/master/PySIApp/Help/PySIHelp.lyx).  The file is converted into a sort of website under the directory [PySIHelp.html.LyXconv](https://github.com/TeledyneLeCroy/PySI/tree/master/PySIApp/Help/PySIHelp.html.LyXconv) using a program called [elyxer project](http://pinchito.es/elyxer/).  I have only ever been successful in setting this up on a linux machine, and when set up properly, the help system is built using the file [convert.sh](https://github.com/TeledyneLeCroy/PySI/tree/master/PySIApp/Help/convert.sh).
 Linkage between the help system and PySIApp is very important, especially in the area of control help.  If you examine PySIApp, you will find that the UI is put together using a class called _Doers_.  Doers do something when executed and maintain the help system linkage (through labels placed throughout the help system) and the code that the doer executes, the pull-down menu system and ribbon bar icons.  This was mostly done to avoid all of the coordination required with activating and deactivating things (a doer can be deactivated and it's ribbon bar icon goes gray along with the pull-down menu item.  But the important thing here is to maintain the connection between the help system links in each doer and the labels in the help system.  Someday a test should be made for this, but for now, one simply needs to be careful.
 ***
-
+## Package Documentation
+The SignalIntegrity library is organized in packages starting at a level just under PySI called SignalIntegrity.  In the SignalIntegrity directory is an __init__ file that works its way through all of the other package directories importing them from the SignalIntegrity base.  
