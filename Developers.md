@@ -32,4 +32,17 @@ The help system for PySIApp is written in LyX in the file [PySIHelp.lyx](https:/
 Linkage between the help system and PySIApp is very important, especially in the area of control help.  If you examine PySIApp, you will find that the UI is put together using a class called _Doers_.  Doers do something when executed and maintain the help system linkage (through labels placed throughout the help system) and the code that the doer executes, the pull-down menu system and ribbon bar icons.  This was mostly done to avoid all of the coordination required with activating and deactivating things (a doer can be deactivated and it's ribbon bar icon goes gray along with the pull-down menu item.  But the important thing here is to maintain the connection between the help system links in each doer and the labels in the help system.  Someday a test should be made for this, but for now, one simply needs to be careful.
 ***
 ## Package Documentation
-The SignalIntegrity library is organized in packages starting at a level just under PySI called [SignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/SignalIntegrity).  In the [SignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/SignalIntegrity) directory is an __init__ file that works its way through all of the other package directories importing them from the SignalIntegrity base.  
+The SignalIntegrity library is organized in packages starting at a level just under PySI called [SignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/SignalIntegrity).  In the [SignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/SignalIntegrity) directory is an [__init__](https://github.com/TeledyneLeCroy/PySI/blob/master/SignalIntegrity/__init__.py) file that works its way through all of the other package directories importing them from the SignalIntegrity base.
+Usually a script begins with the line:
+
+     import SignalIntegrity as si
+
+then all of the objects are listed as si.xxx where xxx are the initials in [__init__](https://github.com/TeledyneLeCroy/PySI/blob/master/SignalIntegrity/__init__.py) (using the initials added by other, deeper __init__ calls.
+
+A software developer using scripts based on the SignalIntegrity package uses the [package documentation](http://teledynelecroy.github.io/PySI/Doc/xhtml/index.xhtml).  This documentation was generated using a tool called [Doxygen](http://www.doxygen.nl/).
+Unfortunately, Doxygen is a tool made for C++ and Java and is not perfect for Python.  I chose it originally because it is capable of creating [LaTeX](https://www.latex-project.org/) documentation that was originally intended with my book - that idea was abandoned.  But still, it produces a very good documentation system.  Again, I've only been successful setting this up on a Linux machine.  When properly set up, it is invoked from the [Doc](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc) directory using:
+
+    doxygen SignalIntegrity
+
+This uses the configuration provided in the [SignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrity) configuration file and blows out two directories underneath - one called latex with the LaTeX documentation and another called xhtml with the web documentation.
+
