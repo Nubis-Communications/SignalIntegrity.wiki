@@ -1,7 +1,8 @@
 This page contains the instructions for developers that want to modify and contribute to the PySI project.
 ***
 The topics covered here are:
-* Code development
+* [Code develpment and releases](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#code-development-and-releases)
+* [Coding Standards](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#coding-standards)
 * PySIApp help system development
 * Code documentation
 * Code testing
