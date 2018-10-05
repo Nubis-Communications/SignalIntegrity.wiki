@@ -1,1 +1,1 @@
-PySI is brought to you by: ![](http://teledynelecroy.github.io/PySI/Images/tlecroy-logo-20.png)
+PySI is brought to you by: ![](http://teledynelecroy.github.io/PySI/Images/tlecroy-logo-10.png)
