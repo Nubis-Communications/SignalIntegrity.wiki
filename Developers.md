@@ -86,6 +86,8 @@ In [SignalIntegrityWindows](https://github.com/TeledyneLeCroy/PySI/tree/master/D
 
 Which uses the local [doxypy.bat](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/doxypy.bat), which simply calls the input filter file.
 
+In order to render any equations in the documentation, you must have [GhostScript](https://www.ghostscript.com/download/gsdnld.html) installed.
+
 ***
 ## Testing
 
