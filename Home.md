@@ -1,4 +1,4 @@
-![](http://teledynelecroy.github.io/PySI/tlecroy-logo.jpg)
+![](http://teledynelecroy.github.io/PySI/Images/tlecroy-logo-50.png)
 # Welcome to the PySI wiki!
 
 PySI is Python based software for signal and power integrity.  It has two main uses:
