@@ -5,8 +5,10 @@ The topics covered here are:
 * [Coding Standards](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#coding-standards)
 * [PySIApp help system development](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#pysiapp-help-system-development)
 * [Package documentation](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#package-documentation)
-* Code testing
+* [Testing](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#testing)
+
 ***
+
 ## Code Development and Releases
 Currently there are two main branches of the git repository used.
 * changes - where all derived branches for code development should be made from.
@@ -83,4 +85,64 @@ In [SignalIntegrityWindows](https://github.com/TeledyneLeCroy/PySI/tree/master/D
     INPUT_FILTER           = doxypy.bat
 
 Which uses the local [doxypy.bat](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/doxypy.bat), which simply calls the input filter file.
+
+***
+## Testing
+
+Testing of PySI is accomplished through the use of the unittest framework.  There are a variety of unit tests along with reggression results in [TestSignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/TestSignalIntegrity).
+
+
+The main test that includes all of the others is located at [TestAll.py](https://github.com/TeledyneLeCroy/PySI/blob/master/TestSignalIntegrity/TestAll.py).  I usually run this from within the [Eclipse IDE](https://www.eclipse.org/).
+
+The simplest way to test the software, however, along with running a coverage test, is to run either:
+
+    bash CoverageTest.sh
+
+or:
+
+    CoverageTest.bat
+
+depending on your platform.  I've noticed that [CoverageTest.sh](https://github.com/TeledyneLeCroy/PySI/blob/master/CoverageTest.sh) has all kinds of machine dependencies which should be fixed.  For now, you will need to make local modifications to run this.  The windows version [CoverageTest.bat](https://github.com/TeledyneLeCroy/PySI/blob/master/CoverageTest.bat) does not seem to have these issues.
+
+When the coverage test runs, 
+
+`C:\Work\PySI>CoverageTest`
+`F...................................................................................................x........x...........................................................................................................................................................................................................................................................................................................E.....................................................................x....................................................................................................................................................................................................................................................................................................................................................................................................`
+`======================================================================`
+`ERROR: testRLGCFit2 (TestRLGCLevMar.TestRLGCLevMar)`
+`----------------------------------------------------------------------`
+`Traceback (most recent call last):`
+  `File "C:\Work\PySI\TestSignalIntegrity\TestRLGCLevMar.py", line 448, in testRLGCFit2`
+    `raise`
+`TypeError: exceptions must be old-style classes or derived from BaseException, not NoneType`
+
+`======================================================================`
+`FAIL: testFiles (TestHeaders.Test)`
+`----------------------------------------------------------------------`
+`Traceback (most recent call last):`
+  `File "C:\Work\PySI\TestSignalIntegrity\TestHeaders.py", line 198, in testFiles`
+    `self.assertFalse(errors,'there were license errors')`
+`AssertionError: there were license errors`
+
+`----------------------------------------------------------------------`
+`Ran 868 tests in 356.698s`
+
+`FAILED (failures=1, errors=1, expected failures=3)`
+`Press any key to continue . . .`
+
+The batch or bash file that does this waits at this point and allows the user to examine the failures.  Here, the test ran 868 tests in 356 seconds, had one failure and one error.  You could then run those unit tests independently to debug things.
+
+Pressing the enter key then causes the html coverage report to open - this will open in your browser.
+
+You will find three major directories in the coverage report.  The testing should test these directories with various amounts of coverage:
+* /PySIApp - this is the python based GUI application.  Being a GUI, this is usually tested by a human.  Because a headless version of this application is utilized within some tests, some portion of PySIApp gets covered.  Coverage here is considered a bonus and not required.
+* /SignalIntegrity - this is the library used for scripted applications, and underneath by PySIApp.  This should be tested at 100 percent coverage.
+* /TestSignalIntegrity - These are the tests.  We also don't really care about the coverage here.
+
+Once the coverage report has been analyzed and closed, closing the command window where the script was executed deletes the html coverage report.  These reports should not be checked into the system.
+
+***
+
+
+
 
