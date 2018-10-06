@@ -91,7 +91,7 @@ In order to render any equations in the documentation, you must have [GhostScrip
 ***
 ## Testing
 
-Testing of PySI is accomplished through the use of the unittest framework.  There are a variety of unit tests along with reggression results in [TestSignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/TestSignalIntegrity).
+Testing of PySI is accomplished through the use of the unittest framework.  There are a variety of unit tests along with regression results in [Test](https://github.com/TeledyneLeCroy/PySI/tree/master/Test).
 
 
 The main test that includes all of the others is located at [TestAll.py](https://github.com/TeledyneLeCroy/PySI/blob/master/TestSignalIntegrity/TestAll.py).  I usually run this from within the [Eclipse IDE](https://www.eclipse.org/).
