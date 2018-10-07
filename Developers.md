@@ -4,7 +4,7 @@ The topics covered here are:
 * [Code develpment and releases](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#code-development-and-releases)
 * [Coding Standards](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#coding-standards)
 * [PySIApp help system development](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#pysiapp-help-system-development)
-* [Package documentation](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#package-documentation)
+* [Building SignalIntegrity package documentation](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc#building-the-package-documentation)
 * [Testing](https://github.com/TeledyneLeCroy/PySI/tree/master/Test#pysi-tests)
 
 ***
@@ -33,62 +33,4 @@ Any listing generated that exceeds these numbers and fails the test simply canno
 The help system for PySIApp is written in LyX in the file [PySIHelp.lyx](https://github.com/TeledyneLeCroy/PySI/tree/master/PySIApp/Help/PySIHelp.lyx).  The file is converted into a sort of website under the directory [PySIHelp.html.LyXconv](https://github.com/TeledyneLeCroy/PySI/tree/master/PySIApp/Help/PySIHelp.html.LyXconv) using a program called [elyxer project](http://pinchito.es/elyxer/).  I have only ever been successful in setting this up on a linux machine, and when set up properly, the help system is built using the file [convert.sh](https://github.com/TeledyneLeCroy/PySI/tree/master/PySIApp/Help/convert.sh).
 Linkage between the help system and PySIApp is very important, especially in the area of control help.  If you examine PySIApp, you will find that the UI is put together using a class called _Doers_.  Doers do something when executed and maintain the help system linkage (through labels placed throughout the help system) and the code that the doer executes, the pull-down menu system and ribbon bar icons.  This was mostly done to avoid all of the coordination required with activating and deactivating things (a doer can be deactivated and it's ribbon bar icon goes gray along with the pull-down menu item.  But the important thing here is to maintain the connection between the help system links in each doer and the labels in the help system.  Someday a test should be made for this, but for now, one simply needs to be careful.
 ***
-## Package Documentation
-The SignalIntegrity library is organized in packages starting at a level just under PySI called [SignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/SignalIntegrity).  In the [SignalIntegrity](https://github.com/TeledyneLeCroy/PySI/tree/master/SignalIntegrity) directory is an [__init__](https://github.com/TeledyneLeCroy/PySI/blob/master/SignalIntegrity/__init__.py) file that works its way through all of the other package directories importing them from the SignalIntegrity base.
-Usually a script begins with the line:
-
-     import SignalIntegrity as si
-
-then all of the objects are listed as si.xxx where xxx are the initials in [__init__](https://github.com/TeledyneLeCroy/PySI/blob/master/SignalIntegrity/__init__.py) (using the initials added by other, deeper __init__ calls.
-
-A software developer using scripts based on the SignalIntegrity package uses the [package documentation](http://teledynelecroy.github.io/PySI/Doc/xhtml/index.xhtml).  This documentation was generated using a tool called [Doxygen](http://www.doxygen.nl/).
-Unfortunately, Doxygen is a tool made for C++ and Java and is not perfect for Python.  I chose it originally because it is capable of creating [LaTeX](https://www.latex-project.org/) documentation that was originally intended with my book - that idea was abandoned.  But still, it produces a very good documentation system.  Again, I've only been successful setting this up on a Linux machine.  When properly set up, it is invoked from the [Doc](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc) directory using:
-
-    doxygen SignalIntegrityWindows
-
-
-or:
-
-
-    doxygen SignalIntegrityLinux
-
-
-depending on which platform you're on.
-
-This uses the configuration provided in the [SignalIntegrityWindows](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityWindows) or [SignalIntegrityLinux](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityLinux) configuration file and creates a directory called xhtml with the web documentation.  Both need to use a hack of [doxypy.py](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/doxypy.py) that strips the triple quoted header required at the top of each Python file prior to processing.  This filter is specified in the [SignalIntegrityLinux](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityLinux) as:
-
-    # The INPUT_FILTER tag can be used to specify a program that doxygen should
-    # invoke to filter for each input file. Doxygen will invoke the filter program
-    # by executing (via popen()) the command:
-    #
-    # <filter> <input-file>
-    #
-    # where <filter> is the value of the INPUT_FILTER tag, and <input-file> is the
-    # name of an input file. Doxygen will then use the output that the filter
-    # program writes to standard output. If FILTER_PATTERNS is specified, this tag
-    # will be ignored.
-    #
-    # Note that the filter must not add or remove lines; it is applied before the
-    # code is scanned, but not when the output code is generated. If lines are added
-    # or removed, the anchors will not be placed correctly.
-    #
-    # Note that for custom extensions or not directly supported extensions you also
-    # need to set EXTENSION_MAPPING for the extension otherwise the files are not
-    # properly processed by doxygen.
-    
-    INPUT_FILTER           = doxypy.py
-
-Usually, Doxygen can find the hacked doxypy.py in the /PySI/Doc/ directory - if it can't you might need to specify the path to this file directly.
-
-In [SignalIntegrityWindows](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/SignalIntegrityWindows) this needs to be specified as:
-
-    INPUT_FILTER           = doxypy.bat
-
-Which uses the local [doxypy.bat](https://github.com/TeledyneLeCroy/PySI/tree/master/Doc/doxypy.bat), which simply calls the input filter file.
-
-In order to render any equations in the documentation, you must have [GhostScript](https://www.ghostscript.com/download/gsdnld.html) installed.
-
-
-
-
 
