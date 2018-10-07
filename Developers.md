@@ -5,7 +5,7 @@ The topics covered here are:
 * [Coding Standards](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#coding-standards)
 * [PySIApp help system development](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#pysiapp-help-system-development)
 * [Package documentation](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#package-documentation)
-* [Testing](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#testing)
+* [Testing](https://github.com/TeledyneLeCroy/PySI/tree/master/Test#pysi-tests)
 
 ***
 
