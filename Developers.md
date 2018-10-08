@@ -1,6 +1,7 @@
 This page contains the instructions for developers that want to modify and contribute to the PySI project.
 ***
 The topics covered here are:
+* [Developer Installation](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#developer-installation)
 * [Code develpment and releases](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#code-development-and-releases)
 * [Coding Standards](https://github.com/TeledyneLeCroy/PySI/wiki/Developers#coding-standards)
 * [PySIApp help system development](https://github.com/TeledyneLeCroy/PySI/wiki/Developers/#pysiapp-help-system-development)
@@ -8,6 +9,16 @@ The topics covered here are:
 * [Testing](https://github.com/TeledyneLeCroy/PySI/tree/master/Test#pysi-tests)
 
 ***
+## Developer Installation
+In order to develop PySI, you will need to use [git](https://git-scm.com/).
+Once you have git installed, create a directory somewhere on your machine, like PySI.  Then, from within that directory, type the following:
+
+    git init
+    git remote add origin https://github.com/TeledyneLeCroy/PySI.git
+    git pull origin changes
+    pip install -e .
+
+This initializes an empty git repository, defines the remote location as the GitHub website, pulls the current state of the branch changes to your repository and installs PySI in a development mode with the source for the installation pointing to your current directory.  See [getting pip](https://stackoverflow.com/questions/35700063/pip-install-python-2-7-windows-7) if you don't already have it installed.
 
 ## Code Development and Releases
 Currently there are two main branches of the git repository used.
