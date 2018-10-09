@@ -7,7 +7,7 @@ There are four categories for installing the software:
 * You want to contribute to the development of PySI.
 ## Simplest Installation for PySIApp GUI based solution users
 In this installation method, you will:
-* [Download the small released zip file](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/downloading-releases).
+* [Download the small released zip file](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#downloading-releases).
 * Install the software.
 * [Run the PYSIApp GUI based software](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#running-the-software).
 ### Downloading Releases
