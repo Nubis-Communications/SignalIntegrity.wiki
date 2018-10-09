@@ -7,12 +7,18 @@ There are four categories for installing the software:
 * You want to contribute to the development of PySI.
 ## Simplest Installation for PySIApp GUI based solution users
 In this installation method, you will:
-* [Download the small released zip file](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/downloading-releases)Download the small released zip file.
+* [Download the small released zip file](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/downloading-releases).
 * Install the software.
-* Run the PYSIApp GUI based software.
+* [Run the PYSIApp GUI based software](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#running-the-software).
 ### Downloading Releases
 Releases are found on the [releases page](https://github.com/TeledyneLeCroy/PySI/releases).  Click on the link named PySI-A.B.C.  This will open a download link.  Download and extract this software to a project or work directory.  The top directory of the extracted software will be PySI, so you don't need to create this directory.
-You can then install and run the software.
+You can then [install](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#installing-the-software) and [run](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#running-the-software) the software.
+***
+### Downloading Source
+Source can be downloaded by either as released source or the master branch.  The master branch should be up to date with the latest release.  The released source is found in either .zip or .tar.gz at [releases page](https://github.com/TeledyneLeCroy/PySI/releases).  The .zip for the master branch can be downloaded from the [PySI Main page](https://github.com/TeledyneLeCroy/PySI).
+
+Download and extract this software to a project or work directory.  The top directory of the extracted software will be PySI-master, so you don't need to create this directory.
+You can then [install](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#installing-the-software) and [run](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#running-the-software) the software.
 ***
 ### Installing the Software
 Before installing, you might want to check the [Software Requirements](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/software-requirements).
@@ -31,10 +37,10 @@ If you don't have pip installed, or don't want to use it, type:
 
 or in Linux, you should type:
 
-   sudo -H python setup.py develop
+    sudo -H python setup.py develop
 
-Then you can run the software.
-
+Then you can [run](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#running-the-software) the software.
+***
 ### Running the Software
 To run the PySIApp GUI application, type:
 
@@ -49,6 +55,18 @@ To write scripts that utilize the PySI tools, from within your Python script, ty
 then, all of the classes and functions are accessed with si.xxx where xxx is the desired namespace.  The documentation for [SignalIntegrity](http://teledynelecroy.github.io/PySI/Doc/xhtml/index.xhtml) is online.
 
 If the documentation for writing scripts using SignalIntegrity is not adequate, it helps to have all of the Test software on your machine.  The tests with almost 100% coverage every line of the SignalIntegrity library and as such are themselves good documentation on how to use the library.
+***
+### Installation Issues
+Sometimes there are installation issues.  The usual issues are:
+* The PySIApp GUI based software cannot be found by the system.
+* The SignalIntegrity library cannot be found from within Python.
 
+Both problems are solved by adding the location of your PySI project to the PYTHONPATH environment variable.
+
+You can always start the PySIApp by navigating to your PySI project, changing directories one level down to PySIApp, and typing:
+
+    python PySIApp.py
+
+***
 ### Software Requirements
 The PySI software runs under Python.  You must have some sort of Python 2.7 installation on your machine.  PySI will run under that installation. There are no binaries for PySI and no matter which platform you are on, Linux or Windows, it will run under that Python installation, OS independent.  The PySIApp GUI based application uses the native Tkinter for it's GUI operation.  Tkinter is part of any Python 2.7 installation by default, so there are no extra libraries to install.
