@@ -2,7 +2,7 @@
 Before installing, you might want to check the [Software Requirements](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#software-requirements).
 
 There are four categories for installing the software:
-* [You just want to use the PySIApp GUI based solution](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/simplest-installation-for-pysiapp-gui-based-solution-users) - this is the simplest and smallest.
+* [You just want to use the PySIApp GUI based solution](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#simplest-installation-for-pysiapp-gui-based-solution-users) - this is the simplest and smallest.
 * [You also want to use the SignalIntegrity library for Python scripted solutions](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#larger-installation-for-scripting-environment) - this assumes that you will be programming in Python.  It assumes that you are not a PySI developer.
 * [You want to contribute to the development of PySI](https://github.com/TeledyneLeCroy/PySI/wiki/Developers).
 ## Simplest Installation for PySIApp GUI based solution users
