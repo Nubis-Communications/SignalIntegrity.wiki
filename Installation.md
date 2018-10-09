@@ -1,5 +1,5 @@
 # Installation
-Before installing, you might want to check the [Software Requirements](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/software-requirements).
+Before installing, you might want to check the [Software Requirements](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#software-requirements).
 
 There are four categories for installing the software:
 * [You just want to use the PySIApp GUI based solution](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/simplest-installation-for-pysiapp-gui-based-solution-users) - this is the simplest.
@@ -21,7 +21,7 @@ Download and extract this software to a project or work directory.  The top dire
 You can then [install](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#installing-the-software) and [run](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#running-the-software) the software.
 ***
 ### Installing the Software
-Before installing, you might want to check the [Software Requirements](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/software-requirements).
+Before installing, you might want to check the [Software Requirements](https://github.com/TeledyneLeCroy/PySI/wiki/Installation/#software-requirements).
 
 If you use pip for installing your Python packages (recommended), then, from within your PySI directory (where the setup.py file is located) type:
 
