@@ -36,6 +36,19 @@ or in Linux, you should type:
 Then you can run the software.
 
 ### Running the Software
-To run the PySI GUI application.
+To run the PySIApp GUI application, type:
+
+    PySI
+
+If everything was installed correctly, this should just work.  If not, see Installation Issues.  The [PySIApp help system](http://teledynelecroy.github.io/PySI/PySIApp/Help/PySIHelp.html.LyXconv/PySIHelp.html) is online and can be accessed within the application.
+
+To write scripts that utilize the PySI tools, from within your Python script, type:
+
+    import SignalIntegrity as si
+
+then, all of the classes and functions are accessed with si.xxx where xxx is the desired namespace.  The documentation for [SignalIntegrity](http://teledynelecroy.github.io/PySI/Doc/xhtml/index.xhtml) is online.
+
+If the documentation for writing scripts using SignalIntegrity is not adequate, it helps to have all of the Test software on your machine.  The tests with almost 100% coverage every line of the SignalIntegrity library and as such are themselves good documentation on how to use the library.
+
 ### Software Requirements
 The PySI software runs under Python.  You must have some sort of Python 2.7 installation on your machine.  PySI will run under that installation. There are no binaries for PySI and no matter which platform you are on, Linux or Windows, it will run under that Python installation, OS independent.  The PySIApp GUI based application uses the native Tkinter for it's GUI operation.  Tkinter is part of any Python 2.7 installation by default, so there are no extra libraries to install.
