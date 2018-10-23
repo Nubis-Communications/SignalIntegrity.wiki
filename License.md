@@ -1,6 +1,8 @@
 ![](http://teledynelecroy.github.io/PySI/PySIApp/Help/PySIHelp.html.LyXconv/gplv3.png)
 
-Copyright (c) 2018 [Teledyne LeCroy](http://teledynelecroy.com/), all rights reserved worldwide.
+Copyright (c) 2018 [Teledyne LeCroy, Inc.](http://teledynelecroy.com/)
+
+All rights reserved worldwide.
 
 PySI is free software: You can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
 
