@@ -1,1 +1,1 @@
-PySI is brought to you by: ![](http://teledynelecroy.github.io/SignalIntegrity/Images/tlecroy-logo-10.png)
+**SignalIntegrity** is brought to you by: ![](http://teledynelecroy.github.io/SignalIntegrity/Images/tlecroy-logo-10.png)
