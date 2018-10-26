@@ -38,7 +38,7 @@ or in Linux, you should type:
     sudo -H python setup.py develop
 
 Then you can [run](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#running-the-software) the software.
-You can also [write Python scripts using SignalIntegrity](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#scripting-with-pysi-signalintegrity).
+You can also [write Python scripts using SignalIntegrity](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation#scripting-with-signalintegrity).
 ***
 ### Running the Software
 To run the SignalIntegrityApp GUI application, type:
@@ -76,10 +76,10 @@ For this installation:
 * [Download the source](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#downloading-source)
 * [Install the software](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#installing-the-software).
 * [Run the SignalIntegrityApp GUI based software](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#running-the-software).
-* [Write Python scripts using SignalIntegrity](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#scripting-with-pysi-signalintegrity)
+* [Write Python scripts using SignalIntegrity](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation#scripting-with-signalintegrity)
 ***
 ### Downloading Source
-Source can be downloaded by either as released source or the master branch.  The master branch should be up to date with the latest release.  The released source is found in either .zip or .tar.gz at [releases page](https://github.com/TeledyneLeCroy/PySI/releases).  The .zip for the master branch can be downloaded from the [SignalIntegrity Main page](https://github.com/TeledyneLeCroy/SignalIntegrity).
+Source can be downloaded by either as released source or the master branch.  The master branch should be up to date with the latest release.  The released source is found in either .zip or .tar.gz at [releases page](https://github.com/TeledyneLeCroy/SignalIntegrity/releases).  The .zip for the master branch can be downloaded from the [SignalIntegrity Main page](https://github.com/TeledyneLeCroy/SignalIntegrity).
 
 Download and extract this software to a project or work directory.  The top directory of the extracted software will be SignalIntegrity-master, so you don't need to create this directory.
 You can then [install](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#installing-the-software) and [run](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#running-the-software) the software.
