@@ -1,11 +1,11 @@
-![](http://teledynelecroy.github.io/PySI/PySIApp/Help/PySIHelp.html.LyXconv/gplv3.png)
+![](http://teledynelecroy.github.io/SignalIntegrity/App/Help/Help.html.LyXconv/gplv3.png)
 
 Copyright (c) 2018 [Teledyne LeCroy, Inc.](http://teledynelecroy.com/)
 
 All rights reserved worldwide.
 
-PySI is free software: You can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
+SignalIntegrity is free software: You can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or any later version.
 
-This program is distrbuted in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License along with this program. If not, see <[https://www.gnu.org/licenses/](https://www.gnu.org/licenses/)>
