@@ -1,4 +1,4 @@
-![](http://teledynelecroy.github.io/PySI/Images/tlecroy-logo-50.png)
+![](http://teledynelecroy.github.io/SignalIntegrity/Images/tlecroy-logo-50.png)
 # Welcome to the **SignalIntegrity** wiki!
 
 SignalIntegrity is Python based software for signal and power integrity brought to you by [Teledyne LeCroy](http://teledynelecroy.com/).  It has two main uses:
