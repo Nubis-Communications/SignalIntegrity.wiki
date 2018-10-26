@@ -13,5 +13,5 @@ SignalIntegrity is Python based software for signal and power integrity brought 
 
 See [Installation](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation) to install the latest released software.
 
-See [Documentation](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/PySI-Documentation) for the complete set of documentation for both the SignalIntegrityApp GUI based application and the SignalIntegrity library.
+See [Documentation](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Documentation) for the complete set of documentation for both the SignalIntegrityApp GUI based application and the SignalIntegrity library.
 
