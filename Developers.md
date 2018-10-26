@@ -4,7 +4,7 @@ The topics covered here are:
 * [Developer Installation](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#developer-installation)
 * [Code develpment and releases](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers#code-development-and-releases)
 * [Coding Standards](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers#coding-standards)
-* [PySIApp help system development](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#pysiapp-help-system-development)
+* [SignalIntegrityApp help system development](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#pysiapp-help-system-development)
 * [Building SignalIntegrity package documentation](https://github.com/TeledyneLeCroy/SignalIntegrity/tree/master/Doc#building-the-package-documentation)
 * [Testing](https://github.com/TeledyneLeCroy/SignalIntegrity/tree/master/Test#pysi-tests)
 
