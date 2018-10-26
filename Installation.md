@@ -53,7 +53,7 @@ To write scripts that utilize the SignalIntegrity tools, from within your Python
 
     import SignalIntegrity.Lib as si
 
-then, all of the classes and functions are accessed with si.xxx where xxx is the desired namespace.  The documentation for [SignalIntegrity](http://teledynelecroy.github.io/PySI/Doc/xhtml/index.xhtml) is online.
+then, all of the classes and functions are accessed with si.xxx where xxx is the desired namespace.  The documentation for [SignalIntegrity](http://teledynelecroy.github.io/SignalIntegrity/Doc/xhtml/index.xhtml) is online.
 
 If the documentation for writing scripts using SignalIntegrity is not adequate, it helps to have all of the [Test](https://github.com/TeledyneLeCroy/SignalIntegrity/tree/master/Test) software on your machine. (see [source download](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#downloading-source)).
 ***
