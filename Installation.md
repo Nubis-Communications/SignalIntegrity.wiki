@@ -2,7 +2,7 @@
 Before installing, you might want to check the [Software Requirements](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#software-requirements).
 
 There are four categories for installing the software:
-* [You just want to use the SignalIntegrityApp GUI based solution](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/_edit#simplest-installation-for-signalintegrityapp-gui-based-solution-users) - this is the simplest and smallest.
+* [You just want to use the SignalIntegrityApp GUI based solution](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#simplest-installation-for-signalintegrityapp-gui-based-solution-users) - this is the simplest and smallest.
 * [You also want to use the SignalIntegrity library for Python scripted solutions](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#larger-installation-for-scripting-environment) - this assumes that you will be programming in Python.  It assumes that you are not a SignalIntegrity developer.
 * [You want to contribute to the development of SignalIntegrity](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers).
 ## Simplest Installation for SignalIntegrityApp GUI based solution users
