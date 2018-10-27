@@ -30,6 +30,25 @@ if you look in the PySI directory, you will find the directory .git (hidden on l
 *.log  
 *.project  
 *.pydevproject  
-PySIApp/Help/PySIHelp.html.LyXconv/  
 
 This will make sure that certain files are excluded from being checked in to git
+# How to add the application on Ubuntu
+First create a desktop launcher using:
+    gnome-desktop-item-edit --create-new ~/Desktop
+
+Fill in the information for the application as (using your appropriate paths based on your computer):
+
+    #!/usr/bin/env xdg-open
+    [Desktop Entry]
+    Version=1.0
+    Type=Application
+    Terminal=false
+    Icon[en_US]=/home/peterp/Work/SignalIntegrity/SignalIntegrity/App/icons/png/AppIcon2.ico
+    Name[en_US]=SignalIntegrity
+    Exec=SignalIntegrity
+    Comment[en_US]=Signal Integrity Tools in Python
+    Name=SignalIntegrity
+    Comment=Signal Integrity Tools in Python
+    Icon=/home/peterp/Work/SignalIntegrity/SignalIntegrity/App/icons/png/AppIcon2.ico
+
+Copy this to `~/.local/share/application` and it will be available as an application that can then be added to the dash menu.
