@@ -7,7 +7,7 @@ The topics covered here are:
 * [SignalIntegrityApp help system development](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#pysiapp-help-system-development)
 * [Building SignalIntegrity package documentation](https://github.com/TeledyneLeCroy/SignalIntegrity/tree/master/Doc#building-the-package-documentation)
 * [Testing](https://github.com/TeledyneLeCroy/SignalIntegrity/tree/master/Test#pysi-tests)
-
+* [Releases](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#release-checklist)
 ***
 ## Developer Installation
 In order to develop SignalIntegrity, you will need to use [git](https://git-scm.com/).
@@ -44,4 +44,25 @@ Any listing generated that exceeds these numbers and fails the test simply canno
 The help system for SignalIntegrityApp is written in LyX in the file Help.lyx.  The file is converted into a sort of website under the directory PySIHelp.html.LyXconv using a program called [elyxer project](http://pinchito.es/elyxer/).  I have only ever been successful in setting this up on a linux machine, and when set up properly, the help system is built using the file convert.sh.
 Linkage between the help system and SignalIntegrityApp is very important, especially in the area of control help.  If you examine SignalIntegrityApp, you will find that the UI is put together using a class called _Doers_.  Doers do something when executed and maintain the help system linkage (through labels placed throughout the help system) and the code that the doer executes, the pull-down menu system and ribbon bar icons.  This was mostly done to avoid all of the coordination required with activating and deactivating things (a doer can be deactivated and it's ribbon bar icon goes gray along with the pull-down menu item.  But the important thing here is to maintain the connection between the help system links in each doer and the labels in the help system.  Someday a test should be made for this, but for now, one simply needs to be careful.
 ***
+## Release Checklist
+To make a release, a subset zip file of the software is created:
+1. Make sure the branch _master_ is up to date with what is intended to be released - make sure it's up to date on the remote system.
+1. Edit `SignalIntegrity.__about__` and bump the version to the next intended number - check it in and push to remote.
+1. Make a copy of the `SignalIntegrity` directory
+1. Rename it to `SignalIntegrity-X.Y.Z`
+1. Delete `*.pyc`
+1. Delete `*cached*.p`
+1. Delete `.*` (all hidden files) - especially .git
+1. Delete the `SignalIntegrity.egg-info` directory
+1. Delete everything in `Doc` except for the `README.md` file
+1. Delete the `Test` directory
+1. Delete the `SignalIntegrity/App/Help` directory
+1. Compress the `SignalIntegrity-X.Y.Z` directory to a zip file - the zip should be named `SignalIntegrity-X.Y.Z` and if opened, the first directory in the tree should be `SignalIntegrity-X.Y.Z`.
+1. On GitHub, start a new release
+    1. tag it with the new version number.
+    1. enter the release notes.
+    1. drag the zip file in.
+    1. at the end, add the line `See [Installation](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation) for installation instructions.`
+
+
 
