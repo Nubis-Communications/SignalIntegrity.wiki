@@ -1,4 +1,4 @@
-![](http://teledynelecroy.github.io/SignalIntegrity/App/Help/Help.html.LyXconv/gplv3.png)
+![](http://teledynelecroy.github.io/SignalIntegrity/SignalIntegrity/App/Help/Help.html.LyXconv/gplv3.png)
 
 Copyright (c) 2018 [Teledyne LeCroy, Inc.](http://teledynelecroy.com/)
 
