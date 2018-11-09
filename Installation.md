@@ -12,7 +12,7 @@ In this installation method, you will:
 * [Run the SignalIntegrityApp GUI based software](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#running-the-software).
 ***
 ### Software Requirements
-The SignalIntegrity software runs under Python.  You must have some sort of Python 2.7 installation on your machine.  SignalIntegrity will run under that installation. There are no binaries for SignalIntegrity and no matter which platform you are on, Linux or Windows, it will run under that Python installation, OS independent.  The SignalIntegrityApp GUI based application uses the native Tkinter for it's GUI operation.  Tkinter is part of any Python 2.7 installation by default, so there are no extra libraries to install.
+The SignalIntegrity software runs under Python.  You must have some sort of Python 2.7 installation on your machine, or as of 1.0.4, you can run a Python 3.6 or greater installation.  SignalIntegrity will run under that installation. There are no binaries for SignalIntegrity and no matter which platform you are on, Linux or Windows, it will run under that Python installation, OS independent.  The SignalIntegrityApp GUI based application uses the native Tkinter for it's GUI operation.  Tkinter is part of any Python installation by default, so there are no extra libraries to install.
 ***
 ### Downloading Releases
 Releases are found on the [releases page](https://github.com/TeledyneLeCroy/SignalIntegrity/releases).  Click on the link named SignalIntegrity-A.B.C.  This will open a download link.  Download and extract this software to a project or work directory.  The top directory of the extracted software will be SignalIntegrity, so you don't need to create this directory.
@@ -39,6 +39,10 @@ or in Linux, you should type:
 
 Then you can [run](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation/#running-the-software) the software.
 You can also [write Python scripts using SignalIntegrity](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation#scripting-with-signalintegrity).
+If you want to export plots in the LaTeX style tikz format (otherwise known as pgfplots), you will need to install the package:
+
+    matplotlib2tikz
+That must be done manually, as the installation does not force that.
 ***
 ### Running the Software
 To run the SignalIntegrityApp GUI application, type:
