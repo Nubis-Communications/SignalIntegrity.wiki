@@ -8,6 +8,7 @@ The topics covered here are:
 * [Building SignalIntegrity package documentation](https://github.com/TeledyneLeCroy/SignalIntegrity/tree/master/Doc#building-the-package-documentation)
 * [Testing](https://github.com/TeledyneLeCroy/SignalIntegrity/tree/master/Test#pysi-tests)
 * [Releases](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#release-checklist)
+* [Installation Details](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#installation-details)
 ***
 ## Developer Installation
 In order to develop SignalIntegrity, you will need to use [git](https://git-scm.com/).
@@ -111,6 +112,31 @@ These are some notes about how installations work.
 Once installed, it seems that the 'build','dist', and 'SignalIntegrity-x.y.x-py2.7.egg' can be removed from the working directory - it's just left there.
 
 By the way, 'pip uninstall SignalIntegrity' removes only the egg file from '/usr/local/python2.7/dist-packages' and leaves the bash script in 'usr/local/bin'.
+
+### sudo -H pip install -e .
+* A file called 'SignalIntegrity.egg-info' is created in the work directory.  It contains only egg information.
+* A bash script goes in `usr/local/bin`:
+
+`#!/usr/bin/python`  
+`# EASY-INSTALL-ENTRY-SCRIPT: 'SignalIntegrity','console_scripts','SignalIntegrity'`  
+`__requires__ = 'SignalIntegrity'`  
+`import re`  
+`import sys`  
+`from pkg_resources import load_entry_point`  
+
+`if __name__ == '__main__':`  
+`    sys.argv[0] = re.sub(r'(-script\.pyw?|\.exe)?$', '', sys.argv[0])`  
+`    sys.exit(`  
+`        load_entry_point('SignalIntegrity', 'console_scripts', 'SignalIntegrity')()`  
+`    )`  
+
+* A file is created in 'usr/local/lib/python2.7/dist-packages/SignalIntegrity.egg-link' is created which is a text file containing the path to the SignalIntegrity work directory.
+* In this case, it seems that the 'SignalIntegrity.egg-info' file left in the work directory must stay there.
+* 'pip uninstall SignalIntegrity' removes only the file 'usr/local/lib/python2.7/dist-packages/SignalIntegrity.egg-link'.  It does not remove the  'SignalIntegrity.egg-info' in the working directory, nor the bash file in `usr/local/bin`.
+
+### sudo -H python setup.py develop
+This seems to do exactly the same thing as [sudo -H pip install -e .](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#sudo--h-pip-install--e-)
+
 
 
 
