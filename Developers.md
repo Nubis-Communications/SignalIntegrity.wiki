@@ -65,6 +65,57 @@ To make a release, a subset zip file of the software is created:
     1. enter the release notes.
     1. drag the zip file in.
     1. at the end, add the line `See [Installation](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation) for installation instructions.`
+## Installation Details
+These are some notes about how installations work.
+### sudo -H pip install . on Linux
+* All of the non-package data files go in `usr/local/SignalIntegrity`.  Like the icon files - no python files seem to be copied here.
+* A bash script goes in `usr/local/bin`:
+
+`#!/usr/bin/python`
+
+`# -*- coding: utf-8 -*-`  
+`import re`  
+`import sys`  
+
+`from SignalIntegrity.App.SignalIntegrityApp import main`  
+
+`if __name__ == '__main__':`  
+    `sys.argv[0] = re.sub(r'(-script\.pyw?|\.exe)?$', '', sys.argv[0])`  
+    `sys.exit(main())`  
+
+* A file is created in 'usr/local/lib/python2.7/dist-packages/SignalIntegrity-x.y.z.dist-info' containing information about the package
+* The python data files (all of the python files, icons, license files, etc.) are copied to '/usr/local/lib/python2.7/dist-packages/SignalIntegrity'
+
+### sudo -H python setup.py install
+* creates write-protected 'build', 'dist' and 'SignalIntegrity.egg-info' in working directory.
+* the build directory contains an empty 'bdist.linux-i686' directory and a directory called 'lib.linux-i686-2.7' containing all of the data files including python source.
+* the 'dist' directory contains a file called 'SignalIntegrity-x.y.z-py2.7.egg' which contains a directory called 'EGG-INFO' and the rest is all of the data files including the python source.
+* the 'SignalIntegrity.egg-info' file contains what seems to be the identical contents in the aforementioned 'EGG-INFO' directory in the egg file in the 'dist' directory.
+* In 'usr/local/bin' is a bash file called 'SignalIntegrity':
+
+`#!/usr/bin/python`  
+`# EASY-INSTALL-ENTRY-SCRIPT: 'SignalIntegrity==1.0.4','console_scripts','SignalIntegrity'`  
+`__requires__ = 'SignalIntegrity==1.0.4'`  
+`import re`  
+`import sys`  
+`from pkg_resources import load_entry_point`  
+
+`if __name__ == '__main__':`  
+`    sys.argv[0] = re.sub(r'(-script\.pyw?|\.exe)?$', '', sys.argv[0])`  
+`    sys.exit(`  
+'         load_entry_point('SignalIntegrity==1.0.4', 'console_scripts', 'SignalIntegrity')()`  '
+'    )`  
+
+* In '/usr/local/python2.7/dist-packages' is the entire aforementioned egg file 'SignalIntegrity-x.y.z-py2.7.egg'
+
+Once installed, it seems that the 'build','dist', and 'SignalIntegrity-x.y.x-py2.7.egg' can be removed from the working directory - it's just left there.
+
+By the way, 'pip uninstall SignalIntegrity' removes only the egg file from '/usr/local/python2.7/dist-packages' and leaves the bash script in 'usr/local/bin'.
+
+
+
+
+ 
 
 
 
