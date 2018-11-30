@@ -52,3 +52,33 @@ Fill in the information for the application as (using your appropriate paths bas
     Icon=/home/peterp/Work/SignalIntegrity/SignalIntegrity/App/icons/png/AppIcon2.ico
 
 Copy this to `~/.local/share/application` and it will be available as an application that can then be added to the dash menu.
+
+# How To Associate .si extensions with SignalIntegrityApp (on Ubuntu Linux)
+from [here](https://askubuntu.com/questions/90214/how-do-i-set-the-default-program):
+
+in the terminal, in the directory where your program is located, type:
+
+    mimeopen -d theFile.si
+
+There is the output:
+
+    Please choose a default application for files of type application/x-ms-dos-executable
+    1) vlc
+    2) ...
+    3) Other...
+
+Use application #3
+Use command: SignalIntegrity %f
+
+In other words, type SignalIntegrity followed by %f.
+
+Choice 2: Generic way
+
+    mimeopen .si
+
+And then do the step above.
+
+I found that I still then had to right click on the file in nautilus and force SignalIntegrity to be the default.  Then, you can simply double click on the file!
+
+
+
