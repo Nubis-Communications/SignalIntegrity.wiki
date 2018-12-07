@@ -80,5 +80,13 @@ And then do the step above.
 
 I found that I still then had to right click on the file in nautilus and force SignalIntegrity to be the default.  Then, you can simply double click on the file!
 
+# How to use SSH key with git and github
+follow the directions at: [using ssh with github](https://help.github.com/articles/connecting-to-github-with-ssh/).
+
+but then, at the command line, type:
+
+    git config --global url."git@github.com:".insteadof "https://github.com/"
+
+This will tell git to use SSH instead of the https address usually specified.
 
 
