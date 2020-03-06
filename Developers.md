@@ -68,6 +68,18 @@ To make a release, a subset zip file of the software is created:
     1. enter the release notes.
     1. drag the zip file in.
     1. at the end, add the line `See [Installation](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation) for installation instructions.`
+
+Then, to release to the Python Packaging Index (PyPI):
+
+In the unzipped directory for the new version:
+
+    python setup.py bdist_wheel --universal
+    twine upload dist/*
+
+You can test it first, by uploading to the test repository:
+
+    twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+
 ## Installation Details
 These are some notes about how installations work.
 ### sudo -H pip install . on Linux
