@@ -41,7 +41,8 @@ Then you can [run](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Instal
 You can also [write Python scripts using SignalIntegrity](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation#scripting-with-signalintegrity).
 If you want to export plots in the LaTeX style tikz format (otherwise known as pgfplots), you will need to install the package:
 
-    matplotlib2tikz
+    tikzplotlib
+
 That must be done manually, as the installation does not force that.
 ***
 ### Running the Software
