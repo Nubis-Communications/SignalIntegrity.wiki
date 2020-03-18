@@ -38,6 +38,11 @@ SC_{41} should have a positive sign, not a negative sign
 
 Fortunately, figure 4.6 is correct.
 
+### page 97 -- equation (4.7)
+_found by Pete Pupalaikis_
+
+The same error in equation (4.5) is in equation (4.7)
+
 ### page 359 -- just above equation (12.2) 
 _found by Pete Pupalaikis_
 
