@@ -6,13 +6,18 @@ The book is 700 pages and with anything that large, it is bound to have mistakes
 
 # Errata
 ****************
-### page 15 -- top of page.
+### page 15 -- top of page
+_found by Keith Roberts of Teledyne LeCroy_
+
 The current vector should be on the left and the voltage vector should be on the right.  i.e. i=Yv.
 
-### page 43 -- middle of the page.
+### page 43 -- middle of the page 
+_found by Keith Roberts of Teledyne LeCroy_
+
 The equation for VS as a function of vp and ip has the incorrect sign.  The minus sign should be a plus sign.
 
-### page 80 -- Line 31 of the listing.
+### page 80 -- Line 31 of the listing
+_found by Gus Blando from Samtec_
 
 The Touchstone 1.1 standard states that the option line is printed in the following order:
 
@@ -22,8 +27,23 @@ but this code is transposing the order of the parameter token and the format tok
 
 On a similar note, the specification says that no more than four pairs of numbers should be written on a line.  This software always writes the numbers for a single frequency on an entire line.  This violates the specification for devices with more than two ports, but also doesn't generally cause a problem.  This has also been fixed in later software releases.
 
-### page 359 -- just above equation (12.2)
+### page 93 -- equation (4.5)
+_found by Gus Blando from Samtec_
+
+Two elements of the large matrix are incorrect. 
+
+SC_{31} should be 0 
+
+SC_{41} should have a positive sign, not a negative sign 
+
+Fortunately, figure 4.6 is correct.
+
+### page 359 -- just above equation (12.2) 
+_found by Pete Pupalaikis_
+
 I misspelled _following_.  I left out an _o_ and spelled it _follwing_.
 
 ### page 497 -- the large equation at the bottom of the page
+_found by Pete Pupalaikis_
+
 the first _log_ should not be italic.  It should be upright roman.
