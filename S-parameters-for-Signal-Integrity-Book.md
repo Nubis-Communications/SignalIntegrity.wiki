@@ -16,6 +16,10 @@ _found by Keith Roberts of Teledyne LeCroy_
 
 The equation for VS as a function of vp and ip has the incorrect sign.  The minus sign should be a plus sign.
 
+### page 61 -- table 3.7 -- very minor
+
+The second row's description has an erroneous period at the end.
+
 ### page 80 -- Line 31 of the listing
 _found by Gus Blando from Samtec_
 
