@@ -47,6 +47,16 @@ _found by Pete Pupalaikis_
 
 The same error in equation (4.5) is in equation (4.7)
 
+### page 98 -- figure 4.8 and page 99 -- figure 4.9
+_found by Gus Blando_
+
+The stimulus m6 should be labeled m2, and all things referring this should use m2.  I wavered while writing this and ended up getting it wrong.
+
+### page 100-101 -- equations 4.9--4.12
+_found by Gus Blando_
+
+They have an erroneous SL21 where SL12 belongs
+
 ### page 359 -- just above equation (12.2) 
 _found by Pete Pupalaikis_
 
