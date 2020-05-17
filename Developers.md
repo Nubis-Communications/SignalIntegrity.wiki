@@ -16,17 +16,19 @@ Once you have git installed, create a directory somewhere on your machine, like 
 
     git init
     git remote add origin https://github.com/TeledyneLeCroy/SignalIntegrity.git
-    git pull origin changes
+    git pull origin InNextRelease
     pip install -e .
 
-This initializes an empty git repository, defines the remote location as the GitHub website, pulls the current state of the branch changes to your repository and installs SignalIntegrity in a development mode with the source for the installation pointing to your current directory.  See [getting pip](https://stackoverflow.com/questions/35700063/pip-install-python-2-7-windows-7) if you don't already have it installed.
+This initializes an empty git repository, defines the remote location as the GitHub website, pulls the current state of the branch InNextRelease to your repository and installs SignalIntegrity in a development mode with the source for the installation pointing to your current directory.  See [getting pip](https://stackoverflow.com/questions/35700063/pip-install-python-2-7-windows-7) if you don't already have it installed.
+
+All development is performed on feature branches that are pulled into the _InNextRelease_ branch as they are completed.  This is a continuous branch from _master_, the branch on which releases are made.
 
 ## Code Development and Releases
 Currently there are two main branches of the git repository used.
-* changes - where all derived branches for code development should be made from.
+* InNextRelease - where all derived branches for code development should be made from.
 * master - where the _released_ code is.
 
-For the time being, only the originator of SignalIntegrity retains the ability to check in on the master branch.  Anyone can check in on any other branches.  Periodically, during development, developers should merge the branch changes onto their branch to keep up to date with any currently approved changes - meaning they are not released, but they are intended to be released at some point in time.  When any development branches are complete enough, the changes branch should be merged onto the development branch, any problems resolved, and then the development branch should be merged onto changes.  A release occurs by merging the changes branch onto the master branch.
+For the time being, only the originator of SignalIntegrity retains the ability to check in on the master branch.  Anyone can check in on any other branches.  Periodically, during development, developers should merge the branch InNextRelease onto their branch to keep up to date with any currently approved changes - meaning they are not released, but they are intended to be released at some point in time.  Better yet would be to _rebase_ their branches to the InNextRelease branch.  When any development branches are complete enough, the InNextRelease branch should be merged onto the development branch, any problems resolved, and then the development branch should be merged onto InNextRelease.  A release occurs by merging the InNextRelease branch onto the master branch.
 ***
 ## Coding Standards
 SignalIntegrity doesn't really adhere strictly to any particular coding standards.  There are, however, a few things to make sure of.  One is that unit tests are generated for any new code and that code coverage is checked.  Because this code is developed in conjunction with a text book, there are listings that appear in the book and this causes the need for certain special things done during the existing unit tests.  You will find that some tests write listings that are included in the book.  The code that writes these listings strip off the comments (as these can be read in the accompanying code documentation), and removes certain esoteric code that is deemed to not be of interest in the textbook.  In other words, the textbook is concentrating on the algorithms themselves and as such don't need to list certain exception checking and handling, results caching and other things that would detract from the understanding of the algorithm.
