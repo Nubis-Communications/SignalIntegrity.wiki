@@ -7,7 +7,8 @@ SignalIntegrity is Python based software for signal and power integrity brought 
     * Linear circuit and system simulation.
     * Solving for interconnected circuits and s-parameter blocks.
     * Deembedding.
-    * Virtual Probing.
+    * Virtual probing.
+    * Network analyzer calibration and calculation.
     * Viewing s-parameter files.
 * SignalIntegrity - a library of Python packages that allow you to create scripted solutions to various signal integrity problems.
 
