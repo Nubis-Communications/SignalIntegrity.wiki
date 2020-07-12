@@ -61,7 +61,7 @@ To make a release, a subset zip file of the software is created:
 1. Delete `.*` (all hidden files) - especially .git
 1. Unlink any linked Doc and Help directories
 1. Delete the `SignalIntegrity.egg-info` directory
-1. Delete the files LinkDoc.sh, LinkHelp.sh, UnlinkDoc.sh, and UnlinkHelp.sh
+1. Delete the files 'LinkDoc.sh', 'LinkHelp.sh', 'UnlinkDoc.sh', and 'UnlinkHelp.sh'
 1. Delete everything in `Doc` except for the `README.md` file
 1. Delete the `Test` directory
 1. Delete the `SignalIntegrity/App/Help` directory
