@@ -12,18 +12,18 @@ PIP install matplotlib
 # How to set up the project with git
 These instructions assume you've installed [Git](https://git-scm.com/) on you machine and have installed  [pip](https://packaging.python.org/tutorials/installing-packages/).
 
-create a directory somewhere on your machine called PySI  
+create a directory somewhere on your machine called SignalIntegrity  
 from within that directory type:  
     git init  
 This adds an empty repository.  Then type:   
-    git remote add origin https://github.com/TeledyneLeCroy/PySI.git   
+    git remote add origin https://github.com/TeledyneLeCroy/SignalIntegrity.git   
 This identifies where the git remote repository is on the internet.  Then type:   
-    git pull origin changes   
-this gets all of the files on the branch changes - this is where most of the work is done.  You could pull master if you wanted the latest sanctioned changes.  Then type:   
+    git pull origin InNextRelease   
+this gets all of the files on the branch InNextRelease - this is where most of the work is done.  You could pull master if you wanted the latest sanctioned changes.  Then type:   
     pip install -e .   
-This will install PySI on your machine, but the code executed will always be the code in your PySI directory.  This way, you can keep pulling changes from origin and it will affect your PySI installation.   
+This will install PySI on your machine, but the code executed will always be the code in your SignalIntegrity directory.  This way, you can keep pulling changes from origin and it will affect your SignalIntegrity installation.   
 
-if you look in the PySI directory, you will find the directory .git (hidden on linux machines).  You will want to edit the file under .git\info\exclude with a text editor and add the following lines to the end:
+if you look in the SignalIntegrity directory, you will find the directory .git (hidden on linux machines).  You will want to edit the file under .git\info\exclude with a text editor and add the following lines to the end:
 
 *.pyc  
 *.aux  
