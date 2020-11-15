@@ -51,6 +51,7 @@ Linkage between the help system and SignalIntegrityApp is very important, especi
 To make a release, a subset zip file of the software is created:
 1. Make sure the branch _master_ is up to date with what is intended to be released - make sure it's up to date on the remote system.
 1. Edit `SignalIntegrity.__about__` and bump the version to the next intended number - check it in and push to remote.
+1. Edit 'setup.py' and make sure that all needed packages are included, and set the version numbers to the current package version numbers currently on the release machine.
 1. Edit the doxygen files and bump their version to the next intended number - check it in and push to remote.
 1. (at this point, you might want run doxygen and push the documentation to the gh-pages branch)
 1. Make a copy of the `SignalIntegrity` directory
