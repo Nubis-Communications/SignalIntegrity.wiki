@@ -1,7 +1,7 @@
 ![](http://teledynelecroy.github.io/SignalIntegrity/Images/tlecroy-logo-50.png)
 # Welcome to the **SignalIntegrity** wiki!
 
-SignalIntegrity is Python based software for signal and power integrity brought to you by [Nubis Communications](http://[teledynelecroy.com](https://www.nubis-inc.com/).  It has two main uses:
+SignalIntegrity is Python based software for signal and power integrity brought to you by [Nubis Communications](https://www.nubis-inc.com/).  It has two main uses:
 
 * SignalIntegrityApp - A GUI software application that is a front-end for the SignalIntegrity library.  It can be used for:
     * Linear circuit and system simulation.
