@@ -16,7 +16,7 @@ create a directory somewhere on your machine called SignalIntegrity
 from within that directory type:  
     git init  
 This adds an empty repository.  Then type:   
-    git remote add origin https://github.com/TeledyneLeCroy/SignalIntegrity.git   
+    git remote add origin https://github.com/Nubis-Communications/SignalIntegrity.git   
 This identifies where the git remote repository is on the internet.  Then type:   
     git pull origin InNextRelease   
 this gets all of the files on the branch InNextRelease - this is where most of the work is done.  You could pull master if you wanted the latest sanctioned changes.  Then type:   
