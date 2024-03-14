@@ -1,7 +1,6 @@
 ![](http://teledynelecroy.github.io/SignalIntegrity/SignalIntegrity/App/Help/Help.html.LyXconv/gplv3.png)
 
-Copyright (c) 2021 [Nubis Communications, Inc.](https://www.nubis-inc.com/)
-
+Copyright (c) 2021 [Nubis Communications, Inc.](https://www.nubis-inc.com/) 
 Copyright (c) 2018-2020 [Teledyne LeCroy, Inc.](http://teledynelecroy.com/)
 
 All rights reserved worldwide.
