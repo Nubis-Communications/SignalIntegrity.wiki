@@ -1,21 +1,21 @@
 This page contains the instructions for developers that want to modify and contribute to the SignalIntegrity project.
 ***
 The topics covered here are:
-* [Developer Installation](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#developer-installation)
-* [Code develpment and releases](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers#code-development-and-releases)
-* [Coding Standards](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers#coding-standards)
-* [SignalIntegrityApp help system development](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#pysiapp-help-system-development)
-* [Building SignalIntegrity package documentation](https://github.com/TeledyneLeCroy/SignalIntegrity/tree/master/Doc#building-the-package-documentation)
-* [Testing](https://github.com/TeledyneLeCroy/SignalIntegrity/tree/master/Test#pysi-tests)
-* [Releases](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#release-checklist)
-* [Installation Details](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#installation-details)
+* [Developer Installation](https://github.com/Nubis-Communications/SignalIntegrity/wiki/Developers/#developer-installation)
+* [Code develpment and releases](https://github.com/Nubis-Communications/SignalIntegrity/wiki/Developers#code-development-and-releases)
+* [Coding Standards](https://github.com/Nubis-Communications/SignalIntegrity/wiki/Developers#coding-standards)
+* [SignalIntegrityApp help system development](https://github.com/Nubis-Communications/SignalIntegrity/wiki/Developers/#pysiapp-help-system-development)
+* [Building SignalIntegrity package documentation](https://github.com/Nubis-Communications/SignalIntegrity/tree/master/Doc#building-the-package-documentation)
+* [Testing](https://github.com/Nubis-Communications/SignalIntegrity/tree/master/Test#pysi-tests)
+* [Releases](https://github.com/Nubis-Communications/SignalIntegrity/wiki/Developers/#release-checklist)
+* [Installation Details](https://github.com/Nubis-Communications/SignalIntegrity/wiki/Developers/#installation-details)
 ***
 ## Developer Installation
 In order to develop SignalIntegrity, you will need to use [git](https://git-scm.com/).
 Once you have git installed, create a directory somewhere on your machine, like SignalIntegrity.  Then, from within that directory, type the following:
 
     git init
-    git remote add origin https://github.com/TeledyneLeCroy/SignalIntegrity.git
+    git remote add origin https://github.com/Nubis-Communications/SignalIntegrity.git
     git pull origin InNextRelease
     pip install -e .
 
@@ -72,7 +72,7 @@ To make a release, a subset zip file of the software is created:
     1. tag it with the new version number.
     1. enter the release notes.
     1. drag the zip file in.
-    1. at the end, add the line `See [Installation](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Installation) for installation instructions.`
+    1. at the end, add the line `See [Installation](https://github.com/Nubis-Communications/SignalIntegrity/wiki/Installation) for installation instructions.`
 
 Then, to release to the Python Packaging Index (PyPI):
 
@@ -154,7 +154,7 @@ By the way, 'pip uninstall SignalIntegrity' removes only the egg file from '/usr
 * 'pip uninstall SignalIntegrity' removes only the file 'usr/local/lib/python2.7/dist-packages/SignalIntegrity.egg-link'.  It does not remove the  'SignalIntegrity.egg-info' in the working directory, nor the bash file in `usr/local/bin`.
 
 ### sudo -H python setup.py develop
-This seems to do exactly the same thing as [sudo -H pip install -e .](https://github.com/TeledyneLeCroy/SignalIntegrity/wiki/Developers/#sudo--h-pip-install--e-)
+This seems to do exactly the same thing as [sudo -H pip install -e .](https://github.com/Nubis-Communications/SignalIntegrity/wiki/Developers/#sudo--h-pip-install--e-)
 
 
 
